@@ -1345,3 +1345,15 @@ code {
 .prof-summary {
   margin-top: 2em;
 }
+
+/* News under the photo */
+.news-sidebar .page-heading { margin-top: 1.5em; margin-bottom: 0.8em; }
+.news-sidebar ul { font-size: 0.9em; }
+.news-sidebar li { margin-bottom: 0.6em; }
+
+/* Mobile: photo on top, news after the intro */
+@media (max-width: 549px) {
+  .home-row { display: flex; flex-direction: column; }
+  .home-row .five.columns { display: contents; }
+  .home-row #profile_picture { order: -1; margin-bottom: 1.5em; }
+}
